@@ -68,6 +68,7 @@ public function getdata(){
 ```
 
 ## **Usage & Example**
+[Function Reference](https://github.com/we-pe/Wepetables/wiki/Function-Reference)
 
 ## **License**
 MIT License.
